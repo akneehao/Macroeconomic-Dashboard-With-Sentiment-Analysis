@@ -1,0 +1,19 @@
+# Macro Desk dashboard (separate from the research requirements in ../requirements.txt)
+streamlit>=1.40
+plotly>=5.24
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+feedparser>=6.0
+yfinance>=0.2.66
+anthropic>=1.0           # AI Analyst with CHAT_PROVIDER=anthropic
+google-genai>=3.0        # AI Analyst with CHAT_PROVIDER=gemini
+python-dotenv>=1.0
+
+# FinBERT inference. On Windows, `pip install torch` gives the CPU build, which is
+# plenty for scoring headlines. For your GPU see https://pytorch.org/get-started/locally/
+torch>=2.6
+transformers>=4.40
+
+# tests
+pytest>=8.0

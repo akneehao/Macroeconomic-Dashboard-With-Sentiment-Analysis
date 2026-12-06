@@ -1,0 +1,69 @@
+# The Macro Desk: a Wall Street broadsheet printed on dollar-bill paper.
+# Light = currency paper with greenback and black ink; dark = the vault at night (engraving ink and gold).
+# The banknote texture itself (lathe work, guilloche rosettes, seals) is drawn in dashboard/macrodesk/chrome.py.
+# Streamlit reads this when you start the app from the project folder (streamlit run dashboard/app.py).
+
+[client]
+toolbarMode = "minimal"            # no Deploy button
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+# Playfair Display for headlines, Libre Franklin (the New York newspaper sans) for text and figures.
+font = "Libre Franklin:https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,300..800;1,400..600&display=swap"
+headingFont = "Playfair Display:https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500..900;1,400..700&display=swap"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+headingFontWeights = [800, 700, 700, 700, 600, 600]
+baseRadius = "0.125rem"
+buttonRadius = "0.125rem"
+metricValueFontSize = "1.85rem"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#1c4d36"           # greenback green
+backgroundColor = "#eaeddc"        # currency paper
+secondaryBackgroundColor = "#dfe4cf"
+textColor = "#15201a"              # engraving ink
+borderColor = "#c4cbb2"
+dataframeBorderColor = "#cfd5bf"
+dataframeHeaderBackgroundColor = "#dfe4cf"
+linkColor = "#1c4d36"
+codeBackgroundColor = "#dfe4cf"
+greenColor = "#0a7d3e"
+redColor = "#b3261e"
+blueColor = "#24497a"              # info callouts in navy (the blue security ribbon)
+yellowColor = "#8a6514"            # warnings in brass
+
+[theme.light.sidebar]              # the desk: the deep green of a bill's back
+backgroundColor = "#0f2e21"
+secondaryBackgroundColor = "#184232"
+textColor = "#eaeddc"
+primaryColor = "#d4af37"           # gold
+borderColor = "#275440"
+linkColor = "#e2c35c"
+codeBackgroundColor = "#184232"
+
+[theme.dark]
+primaryColor = "#d4af37"           # gold
+backgroundColor = "#0a1410"        # the vault
+secondaryBackgroundColor = "#12221a"
+textColor = "#e6eadb"
+borderColor = "#22382c"
+dataframeBorderColor = "#1d3026"
+dataframeHeaderBackgroundColor = "#12221a"
+linkColor = "#e2c35c"
+codeBackgroundColor = "#12221a"
+greenColor = "#5cc98a"
+redColor = "#ef6a6a"
+blueColor = "#8fb3e8"
+yellowColor = "#e2c35c"
+
+[theme.dark.sidebar]
+backgroundColor = "#06100b"
+secondaryBackgroundColor = "#0e1c15"
+textColor = "#e6eadb"
+primaryColor = "#d4af37"
+borderColor = "#1a2f24"
+linkColor = "#e2c35c"
+codeBackgroundColor = "#0e1c15"

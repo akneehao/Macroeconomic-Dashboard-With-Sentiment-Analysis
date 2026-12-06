@@ -1,0 +1,7 @@
+# per-user state
+.env
+.agent.json
+.chat_sessions.json
+.chats/
+__pycache__/
+.pytest_cache/
